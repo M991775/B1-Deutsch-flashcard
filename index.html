@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131c">
+  <title>Deutsch 1000 — A1–B1 每日学习</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Deutsch1000">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">D</span><span>Deutsch<span class="muted">1000</span></span></a>
+    <nav class="app-nav" aria-label="主功能">
+      <button id="nav-flash" class="nav-btn active">单词闪卡</button>
+      <button id="nav-grammar" class="nav-btn">语法复习</button>
+    </nav>
+    <div class="top-actions">
+      <div class="mode-switch" id="mode-switch" role="tablist" aria-label="学习模式">
+        <button id="mode-daily" class="mode-btn active" role="tab" aria-selected="true">每日学习</button>
+        <button id="mode-browse" class="mode-btn" role="tab" aria-selected="false">自由浏览</button>
+      </div>
+      <span id="connection-status" class="status online"><i></i> Saved on this device</span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- ============ 单词闪卡 ============ -->
+    <section id="flash-section">
+      <section class="intro">
+        <div>
+          <p class="eyebrow">YOUR GERMAN VOCABULARY WORKSPACE</p>
+          <h1>Build your <span>German B1</span>.</h1>
+          <p class="subheading">每天 10 个新词 · Anki 式间隔复习 · TELC A1–B1</p>
+        </div>
+        <div class="total-card"><strong id="total-count">0</strong><span>words loaded</span></div>
+      </section>
+
+      <!-- 每日学习面板 -->
+      <section class="daily-panel" id="daily-panel">
+        <article class="dp-card"><span>今日新词</span><strong id="daily-new-count">0 / 10</strong><small>今天已学新词</small></article>
+        <article class="dp-card"><span>到期复习</span><strong id="daily-due-count">0</strong><small>今天需要复习</small></article>
+        <article class="dp-card"><span>会话进度</span><strong id="daily-session-pos">0 / 0</strong><small>本次学习</small></article>
+        <article class="dp-card dp-action">
+          <button id="daily-start" class="button button-primary">开始 / 继续今日学习</button>
+          <small id="daily-hint">先做到期复习，再学新词</small>
+        </article>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card"><span>Studied</span><strong id="studied-count">0</strong><small>已学过的卡</small></article>
+        <article class="stat-card"><span>Known</span><strong id="known-count">0</strong><small>已掌握（间隔≥21天）</small></article>
+        <article class="stat-card"><span>To review</span><strong id="review-count">0</strong><small>今天到期待复习</small></article>
+        <article class="stat-card progress-card"><span>Overall progress</span><strong id="progress-percent">0%</strong><div class="progress-track"><div id="progress-bar"></div></div></article>
+      </section>
+
+      <section class="workspace">
+        <aside class="sidebar" id="sidebar">
+          <div class="side-group">
+            <label for="direction">Card direction</label>
+            <select id="direction"><option value="de-en">German → English + 中文</option><option value="en-de">English + 中文 → German</option></select>
+          </div>
+          <div class="side-group">
+            <label for="deck-filter">Word deck</label>
+            <select id="deck-filter"><option value="all">All decks</option></select>
+          </div>
+          <div class="side-group">
+            <label for="level-filter">Word level</label>
+            <select id="level-filter">
+              <option value="all">All levels</option>
+              <option value="A2">A2</option>
+              <option value="B1">B1</option>
+              <option value="B2">B2</option>
+            </select>
+          </div>
+          <div class="side-group">
+            <label for="type-filter">Word category</label>
+            <select id="type-filter">
+              <option value="all">All categories</option>
+              <option value="noun">Nouns</option>
+              <option value="verb">Verbs</option>
+              <option value="adjective">Adjectives</option>
+              <option value="adverb">Adverbs</option>
+              <option value="preposition">Prepositions</option>
+              <option value="conjunction">Conjunctions</option>
+              <option value="expression">Expressions</option>
+              <option value="verb-preposition">Verb + preposition</option>
+              <option value="sentence-pattern">Sentence patterns</option>
+              <option value="connector">Connectors</option>
+            </select>
+          </div>
+          <div class="side-group">
+            <label for="status-filter">Study status</label>
+            <select id="status-filter"><option value="all">All cards</option><option value="new">Not studied</option><option value="studied">Studied (all rated)</option><option value="review">To review</option><option value="known">Understood</option></select>
+          </div>
+          <div class="side-group">
+            <label for="search">Find a word</label>
+            <input id="search" type="search" placeholder="Search German, English…">
+          </div>
+          <div class="side-note"><strong>Study tip</strong><p>Try to recall the answer before flipping the card. Mark it honestly so your review list stays useful.</p></div>
+        </aside>
+
+        <section class="study-area">
+          <div class="deck-heading">
+            <div><p class="eyebrow" id="deck-eyebrow">FLASHCARD SESSION</p><h2 id="deck-title">All vocabulary</h2></div>
+            <span id="card-position" class="counter">0 / 0</span>
+          </div>
+          <div class="card" id="flashcard" role="button" tabindex="0" aria-label="Flashcard. Press Enter or Space to reveal the answer.">
+            <div class="card-top"><span id="word-type" class="tag">NOUN</span><span class="flip-hint">CLICK TO REVEAL <span>↗</span></span></div>
+            <div id="card-front" class="card-content"></div>
+            <div class="card-bottom"><span id="front-hint">German vocabulary</span><span class="card-symbol">↻</span></div>
+            <div id="card-back" class="card-back hidden"></div>
+          </div>
+          <div class="controls">
+            <button id="previous-btn" class="button button-quiet">← Previous</button>
+            <button id="flip-btn" class="button button-primary">Reveal answer</button>
+            <button id="next-btn" class="button button-quiet">Next →</button>
+          </div>
+          <div class="rating-row">
+            <button id="again-btn" class="rating rating-again"><span>↺</span><b>忘记</b><small>明天再复习</small></button>
+            <button id="good-btn" class="rating rating-good"><span>✓</span><b>记得</b><small>间隔 × 系数</small></button>
+            <button id="easy-btn" class="rating rating-easy"><span>↑</span><b>轻松</b><small>间隔更长</small></button>
+          </div>
+          <p id="feedback" class="feedback" aria-live="polite"></p>
+        </section>
+      </section>
+    </section>
+
+    <!-- ============ 语法复习 ============ -->
+    <section id="grammar-section" style="display:none">
+      <section class="intro">
+        <div>
+          <p class="eyebrow">TELC GRAMMAR REVIEW</p>
+          <h1>语法<span>复习</span>。</h1>
+          <p class="subheading">A1 / A2 要点速查 · B1 详细讲解 + 练习（判分）</p>
+        </div>
+        <div class="total-card"><strong id="grammar-total">0</strong><span>grammar topics</span></div>
+      </section>
+      <div class="grammar-layout">
+        <aside class="grammar-sidebar" id="grammar-sidebar"></aside>
+        <section class="grammar-detail" id="grammar-detail">
+          <div class="g-empty">请从左侧选择一个语法专题。</div>
+        </section>
+      </div>
+    </section>
+
+    <footer><span>Deutsch1000 · B1 vocabulary trainer</span><span>Your progress is saved locally in this browser.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,549 @@
+[
+  {
+    "id": "a1-articles",
+    "level": "A1",
+    "title": "定冠词与不定冠词",
+    "kind": "quickref",
+    "explanation": "<p>德语名词有性（阳性 der / 阴性 die / 中性 das），必须随名词一起记。冠词还有<b>格</b>的变化（主格/宾格/与格，见 A2）。</p><table><tr><th></th><th>阳性</th><th>阴性</th><th>中性</th><th>复数</th></tr><tr><td><b>定冠词</b></td><td>der</td><td>die</td><td>das</td><td>die</td></tr><tr><td><b>不定冠词</b></td><td>ein</td><td>eine</td><td>ein</td><td>—</td></tr><tr><td><b>否定（kein）</b></td><td>kein</td><td>keine</td><td>kein</td><td>keine</td></tr></table><p>口诀：名词三要素「性、数、格」；查词典记名词时一定要同时记 der/die/das。</p>",
+    "examples": [
+      { "de": "Das ist ein Mann.", "zh": "这是一个男人。" },
+      { "de": "Ich sehe die Frau.", "zh": "我看见那个女人。" },
+      { "de": "Das Kind spielt im Garten.", "zh": "孩子在花园里玩。" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a1-present",
+    "level": "A1",
+    "title": "现在时动词变位",
+    "kind": "quickref",
+    "explanation": "<p>规则动词去 -en 加词尾；不规则动词（sein、haben、gehen 等）需单独记。</p><table><tr><th>人称</th><th>machen</th><th>sein</th><th>haben</th></tr><tr><td>ich</td><td>mache</td><td>bin</td><td>habe</td></tr><tr><td>du</td><td>machst</td><td>bist</td><td>hast</td></tr><tr><td>er/sie/es</td><td>macht</td><td>ist</td><td>hat</td></tr><tr><td>wir</td><td>machen</td><td>sind</td><td>haben</td></tr><tr><td>ihr</td><td>macht</td><td>seid</td><td>habt</td></tr><tr><td>sie/Sie</td><td>machen</td><td>sind</td><td>haben</td></tr></table><p>常见变音动词：fahren→er fährt、lesen→er liest、sprechen→er spricht、nehmen→er nimmt。</p>",
+    "examples": [
+      { "de": "Ich mache die Hausaufgaben.", "zh": "我做作业。" },
+      { "de": "Er ist Student.", "zh": "他是大学生。" },
+      { "de": "Sie fährt mit dem Bus.", "zh": "她坐公交车。（fahren 变音）" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a1-modal",
+    "level": "A1",
+    "title": "情态动词基础",
+    "kind": "quickref",
+    "explanation": "<table><tr><th>情态动词</th><th>意思</th><th>ich</th><th>du</th><th>er/sie/es</th></tr><tr><td>können</td><td>能、会</td><td>kann</td><td>kannst</td><td>kann</td></tr><tr><td>müssen</td><td>必须</td><td>muss</td><td>must</td><td>muss</td></tr><tr><td>wollen</td><td>想要</td><td>will</td><td>willst</td><td>will</td></tr><tr><td>dürfen</td><td>可以（允许）</td><td>darf</td><td>darfst</td><td>darf</td></tr><tr><td>mögen</td><td>喜欢</td><td>mag</td><td>magst</td><td>mag</td></tr></table><p>情态动词变位占第二位，实义动词原形放句末（框架结构 Satzklammer）。</p>",
+    "examples": [
+      { "de": "Ich kann gut schwimmen.", "zh": "我游泳很好。" },
+      { "de": "Du musst viel lernen.", "zh": "你必须多学习。" },
+      { "de": "Darf ich hier rauchen?", "zh": "我可以在这里抽烟吗？（允许）" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a1-questions",
+    "level": "A1",
+    "title": "疑问句与否定",
+    "kind": "quickref",
+    "explanation": "<p><b>一般疑问句</b>（是/否）：动词放第一位。<i>Kommst du?</i> 你来吗？</p><p><b>特殊疑问句</b>（W-Fragen）：疑问词 + 动词 + 主语。疑问词：wer（谁）、was（什么）、wo（哪里）、wann（何时）、warum（为什么）、wie（怎样）、wohin（去哪）、woher（从哪）。</p><p><b>否定</b>：<b>nicht</b>（否定动词/形容词/副词/整体）与 <b>kein</b>（否定带不定冠词或无冠词的名词）。</p><p>例：<i>Ich habe kein Geld.</i> 我没有钱。<i>Ich komme nicht.</i> 我不来。</p>",
+    "examples": [
+      { "de": "Wo wohnst du?", "zh": "你住在哪里？" },
+      { "de": "Ich verstehe das nicht.", "zh": "我不理解这个。" },
+      { "de": "Er hat keine Zeit.", "zh": "他没有时间。（kein）" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a1-wordorder",
+    "level": "A1",
+    "title": "基本语序",
+    "kind": "quickref",
+    "explanation": "<p>陈述句：动词永远在<b>第二位</b>（主语常在第一，但不是必须）。</p><p><i>Ich</i> (1) <i>lerne</i> (2) <i>Deutsch.</i> 我学德语。</p><p><i>Heute</i> (1) <i>lerne</i> (2) <i>ich Deutsch.</i> 今天我学德语（动词仍在第二位）。</p><p>一般疑问句动词在第一，从句动词在末位（见 B1）。可分动词前缀、情态动词后的实义动词都放句末。</p>",
+    "examples": [
+      { "de": "Am Montag gehe ich zur Arbeit.", "zh": "星期一我去上班。" },
+      { "de": "Ich stehe um sieben Uhr auf.", "zh": "我七点起床。（aufstehen 前缀 auf 在句末）" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a1-numbers",
+    "level": "A1",
+    "title": "数字、时间与日期",
+    "kind": "quickref",
+    "explanation": "<table><tr><th>内容</th><th>例</th></tr><tr><td>数字</td><td>eins, zwei, drei … zehn, zwanzig, hundert</td></tr><tr><td>整点时间</td><td>Es ist acht Uhr. 八点。</td></tr><tr><td>星期</td><td>Montag, Dienstag … Sonntag</td></tr><tr><td>月份</td><td>Januar … Dezember</td></tr><tr><td>日期</td><td>am 1. Mai（五月一日）</td></tr></table><p>时间介词：<b>um</b>（整点）、<b>am</b>（某天/周末）、<b>im</b>（月/季/年）。</p>",
+    "examples": [
+      { "de": "Der Kurs beginnt um neun Uhr.", "zh": "课程九点开始。" },
+      { "de": "Am Samstag gehe ich einkaufen.", "zh": "星期六我去购物。" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a1-imperativ",
+    "level": "A1",
+    "title": "祈使句（Imperativ）",
+    "kind": "quickref",
+    "explanation": "<p>祈使句表命令、请求、建议，动词放<b>第一位</b>。分三种人称：</p><table><tr><th>人称</th><th>构成</th><th>例</th></tr><tr><td>du</td><td>词干（+e）</td><td>Komm! / Mach(e)!</td></tr><tr><td>ihr</td><td>词干 + t</td><td>Kommt!</td></tr><tr><td>Sie</td><td>动词原形 + Sie</td><td>Kommen Sie!</td></tr></table><p>变音动词 du 形式不带变音：fahren→Fahr!（不是 Fähr!）。可分动词前缀放句末：<i>Steh auf!</i> 起来！</p>",
+    "examples": [
+      { "de": "Komm bitte hierher!", "zh": "请到这里来！（du）" },
+      { "de": "Machen Sie die Tür zu!", "zh": "请把门关上！（Sie 礼貌）" },
+      { "de": "Steht auf!", "zh": "起立！（ihr）" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a2-perfect",
+    "level": "A2",
+    "title": "完成时与过去时",
+    "kind": "quickref",
+    "explanation": "<p><b>完成时（Perfekt）</b>：口语常用。haben/sein + 过去分词（Partizip II）。</p><p><b>过去时（Präteritum）</b>：书面叙述常用，尤其 sein/haben/情态动词。</p><p>助动词 <b>sein</b> 用于：位置移动（gehen、fahren、kommen）、状态变化（werden、wachsen）、以及 sein/bleiben 等。</p><p>规则过去分词：ge + 词干 + (e)t（machen→gemacht）；不规则：ge + 词干变化 + en（gehen→gegangen、lesen→gelesen）。可分动词：前缀+ge+词干+t（aufstehen→aufgestanden）。</p>",
+    "examples": [
+      { "de": "Ich habe das Buch gelesen.", "zh": "我读了这本书。" },
+      { "de": "Er ist nach Berlin gefahren.", "zh": "他去了柏林。（sein）" },
+      { "de": "Gestern war ich zu Hause.", "zh": "昨天我在家。（sein 过去时）" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a2-cases",
+    "level": "A2",
+    "title": "宾格与与格",
+    "kind": "quickref",
+    "explanation": "<table><tr><th>格</th><th>功能</th><th>der</th><th>die</th><th>das</th><th>die(复)</th></tr><tr><td>主格 Nom</td><td>主语</td><td>der</td><td>die</td><td>das</td><td>die</td></tr><tr><td>宾格 Akk</td><td>直接宾语</td><td>den</td><td>die</td><td>das</td><td>die</td></tr><tr><td>与格 Dat</td><td>间接宾语</td><td>dem</td><td>der</td><td>dem</td><td>den</td></tr></table><p>「人三物四」：多数动词「人」用与格、「物」用宾格。<i>Ich gebe dem Mann das Buch.</i> 我把书给那个男人。</p><p>只带与格的常见动词：helfen、gefallen、gehören、danken、antworten。</p>",
+    "examples": [
+      { "de": "Ich sehe den Hund.", "zh": "我看见那条狗。（宾格）" },
+      { "de": "Ich helfe der Frau.", "zh": "我帮助那个女人。（与格）" },
+      { "de": "Das Geschenk gefällt mir.", "zh": "我喜欢这份礼物。（gefallen + 与格）" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a2-genitiv",
+    "level": "A2",
+    "title": "属格（Genitiv）",
+    "kind": "quickref",
+    "explanation": "<p>属格表所属关系，回答 Wessen?（谁的？）。</p><table><tr><th></th><th>阳性</th><th>阴性</th><th>中性</th><th>复数</th></tr><tr><td>定冠词</td><td>des + (e)s</td><td>der</td><td>des + (e)s</td><td>der</td></tr></table><p>阳/中性名词属格常加 <b>-(e)s</b>：des Mannes、des Kindes。</p><p>口语常用 <b>von + 与格</b> 替代：<i>das Haus von meinem Vater</i> = <i>das Haus meines Vaters</i> 我父亲的房子。</p><p>属格介词：während、wegen、trotz、statt。</p>",
+    "examples": [
+      { "de": "Das ist das Haus des Mannes.", "zh": "这是那个男人的房子。" },
+      { "de": "Die Farbe des Autos gefällt mir.", "zh": "我喜欢这辆车的颜色。" },
+      { "de": "Wegen des Regens bleiben wir zu Hause.", "zh": "因为下雨我们待在家。（wegen + 属格）" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a2-prepositions",
+    "level": "A2",
+    "title": "介词基础",
+    "kind": "quickref",
+    "explanation": "<table><tr><th>类型</th><th>介词</th><th>例</th></tr><tr><td>宾格介词</td><td>für, ohne, durch, um, gegen</td><td>für dich 为了你</td></tr><tr><td>与格介词</td><td>mit, nach, aus, zu, von, bei, seit</td><td>mit dem Auto 坐汽车</td></tr><tr><td>两用介词</td><td>in, an, auf, über, unter, vor, hinter, neben, zwischen</td><td>in der Schule（在…里，静态与格）/ in die Schule（进入…，动态宾格）</td></tr></table><p>两用介词规则：问「在哪里 Wo?」用与格；问「去哪里 Wohin?」用宾格。</p>",
+    "examples": [
+      { "de": "Ich fahre mit dem Bus.", "zh": "我坐公交车。" },
+      { "de": "Ich gehe in die Schule.", "zh": "我去上学（进入学校，动态）。" },
+      { "de": "Das Buch liegt auf dem Tisch.", "zh": "书在桌上（静态，与格）。" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a2-comparative",
+    "level": "A2",
+    "title": "形容词比较级",
+    "kind": "quickref",
+    "explanation": "<p>比较级 = 原级 + <b>-er</b>；最高级 = <b>am + 原级 + -sten</b>（作表语/副词）。</p><p>不规则：gut → besser → am besten；viel → mehr → am meisten；gern → lieber → am liebsten；hoch → höher → am höchsten。</p><p>比较用 <b>als</b>（比）；相同用 <b>so … wie</b>（像…一样）。</p>",
+    "examples": [
+      { "de": "Mein Auto ist schneller als deins.", "zh": "我的车比你的快。" },
+      { "de": "Er ist so groß wie ich.", "zh": "他和我一样高。" },
+      { "de": "Sie läuft am schnellsten.", "zh": "她跑得最快。" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a2-clauses",
+    "level": "A2",
+    "title": "dass / weil / wenn 基础从句",
+    "kind": "quickref",
+    "explanation": "<p>从句中<b>动词放末位</b>，主句与从句之间用逗号。</p><p><b>dass</b>（宾语从句）：<i>Ich weiß, dass du kommst.</i> 我知道你要来。</p><p><b>weil</b>（原因）：<i>Ich bleibe, weil ich müde bin.</i> 我留下，因为我累。</p><p><b>wenn</b>（条件/每当）：<i>Wenn es regnet, bleibe ich zu Hause.</i> 下雨时我待在家。</p><p>从句在前时，主句动词提前到第一位（因为从句整体占第一位）。</p>",
+    "examples": [
+      { "de": "Ich glaube, dass er recht hat.", "zh": "我相信他是对的。" },
+      { "de": "Wenn ich Zeit habe, lese ich.", "zh": "我有时间时就读书。" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a2-reflexive",
+    "level": "A2",
+    "title": "反身动词",
+    "kind": "quickref",
+    "explanation": "<p>反身动词带反身代词（mich/dich/sich/uns/euch/sich），宾语与主语为同一人。</p><p>常用：sich freuen（高兴）、sich interessieren（感兴趣）、sich waschen（洗）、sich beeilen（赶快）、sich setzen（坐下）、sich anziehen（穿衣）。</p><p>多数反身代词用<b>宾格</b>；当句中已有宾格宾语时，反身代词改用<b>与格</b>（sich etwas waschen）。</p>",
+    "examples": [
+      { "de": "Er interessiert sich für Musik.", "zh": "他对音乐感兴趣。" },
+      { "de": "Ich freue mich auf den Urlaub.", "zh": "我期待假期。" },
+      { "de": "Sie zieht sich an.", "zh": "她在穿衣服。" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a2-trennbar",
+    "level": "A2",
+    "title": "可分与不可分动词",
+    "kind": "quickref",
+    "explanation": "<p><b>可分动词</b>前缀（auf-、an-、mit-、ein-、aus-、zu-、vor-…）在现在时/过去时中分离放句末；完成时分词 = 前缀+ge+词干+t（aufstehen→aufgestanden）。</p><p><b>不可分动词</b>前缀（be-、ge-、er-、ver-、zer-、ent-、emp-、miss-）永不分离，且过去分词不加 ge-（verstehen→verstanden、bekommen→bekommen）。</p><p>部分前缀（über-、unter-、wieder-）既可分又不可分，意思不同：<i>übersetzen</i>（摆渡，可分）/（翻译，不可分）。</p>",
+    "examples": [
+      { "de": "Ich stehe um sieben Uhr auf.", "zh": "我七点起床。（aufstehen 分离）" },
+      { "de": "Ich habe das Buch mitgebracht.", "zh": "我带来了这本书。（mitbringen 完成时）" },
+      { "de": "Ich verstehe dich gut.", "zh": "我很理解你。（verstehen 不可分）" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "a2-modalpartikeln",
+    "level": "A2",
+    "title": "语气助词（Modalpartikeln）",
+    "kind": "quickref",
+    "explanation": "<p>语气助词让句子带上语气，不改变基本意思，口语中极常用：</p><ul><li><b>denn</b>（疑问句里表好奇）：Wie heißt du denn? 你叫什么名字呀？</li><li><b>doch</b>（表「你不是知道吗/应该」）：Komm doch mit! 你就一起来吧！</li><li><b>ja</b>（表「众所周知/提醒」）：Das weißt du ja. 这你又不是不知道。</li><li><b>mal</b>（表「一下」，软化请求）：Warte mal! 等一下！</li><li><b>eigentlich</b>（表「其实」）：Was machst du eigentlich hier? 你到底在这干嘛？</li></ul>",
+    "examples": [
+      { "de": "Komm doch mit!", "zh": "你就一起来吧！" },
+      { "de": "Warte mal!", "zh": "等一下！" }
+    ],
+    "quiz": []
+  },
+  {
+    "id": "b1-tenses",
+    "level": "B1",
+    "title": "动词与时态（含过去完成时、将来时）",
+    "kind": "detail",
+    "explanation": "<p><b>1. 现在时（Präsens）</b>：当前、习惯或近未来。</p><p><b>2. 完成时（Perfekt）</b>：口语过去。= haben/sein + Partizip II。用 sein 的动词：位置移动、状态变化、sein/bleiben。</p><p><b>3. 过去时（Präteritum）</b>：书面叙述（故事、新闻）。sein/haben/情态动词日常也常用过去时。</p><p><b>4. 过去完成时（Plusquamperfekt）</b>：表「过去的过去」，用于时间从句强调先后。= hatte/war + Partizip II。<i>Nachdem ich gegessen hatte, ging ich schlafen.</i> 我吃完（先）就去睡（后）。</p><p><b>5. 将来时（Futur I）</b>：werden + 原形，表打算/预测。<b>将来完成时（Futur II）</b>：werden + Partizip II + haben/sein，表将来某时已完成的动作。</p><p><b>6. 可分/反身动词</b>：见 A2 速查。</p>",
+    "examples": [
+      { "de": "Ich habe gestern Deutsch gelernt.", "zh": "我昨天学了德语。（完成时）" },
+      { "de": "Er ist letztes Jahr nach Berlin gefahren.", "zh": "他去年去了柏林。（sein + 完成时）" },
+      { "de": "Nachdem ich gegessen hatte, ging ich schlafen.", "zh": "我吃完饭就去睡了。（过去完成时）" },
+      { "de": "Ich werde morgen meine Prüfung schreiben.", "zh": "我明天将参加考试。（将来时）" }
+    ],
+    "quiz": [
+      { "q": "「gehen」的完成时用哪个助动词？", "options": ["haben", "sein", "werden"], "answer": 1, "explain": "位置移动动词用 sein：ist gegangen。" },
+      { "q": "Nachdem ich gegessen ___, ging ich schlafen.", "options": ["habe", "hatte", "war"], "answer": 1, "explain": "过去完成时 Plusquamperfekt = hatte + Partizip II。" },
+      { "q": "可分动词「aufstehen」的完成时是？", "options": ["ist aufgestanden", "hat aufgestanden", "ist aufgesteht"], "answer": 0, "explain": "aufstehen 用 sein，分词 = auf + ge + standen。" },
+      { "q": "Ich ___ nächstes Jahr Deutsch studieren.（将来时）", "options": ["will", "werde", "habe"], "answer": 1, "explain": "Futur I = werden + 动词原形。" }
+    ]
+  },
+  {
+    "id": "b1-cases",
+    "level": "B1",
+    "title": "名词与四格（Kasus）",
+    "kind": "detail",
+    "explanation": "<p><b>主格</b>（Wer? 主语）、<b>宾格</b>（Wen/Was? 直接宾语）、<b>与格</b>（Wem? 间接宾语）、<b>属格</b>（Wessen? 所属）。</p><p>冠词变化：der→den/dem/des；die→die/der/der；das→das/dem/des；复数 die→die/den/der。</p><p>关键：哪些动词/介词带哪个格要逐个记。带与格动词：helfen、gehören、gefallen、danken、folgen；带宾格：fragen、sehen、lieben、kennen；带双宾语（人三物四）：geben、schenken、zeigen、schicken。</p><p>属格在口语中常被 von + 与格替代。</p>",
+    "examples": [
+      { "de": "Ich sehe den Mann.", "zh": "我看见那个男人。（宾格）" },
+      { "de": "Ich helfe dem Mann.", "zh": "我帮助那个男人。（与格）" },
+      { "de": "Das ist das Haus des Mannes.", "zh": "这是那个男人的房子。（属格）" },
+      { "de": "Ich schenke der Frau ein Buch.", "zh": "我送给那个女人一本书。（人三物四）" }
+    ],
+    "quiz": [
+      { "q": "Ich sehe ___ Mann.", "options": ["der", "den", "dem"], "answer": 1, "explain": "sehen 带宾格，阳性宾格 = den。" },
+      { "q": "Ich helfe ___ Kind.", "options": ["das", "dem", "den"], "answer": 1, "explain": "helfen 带与格，中性与格 = dem。" },
+      { "q": "Das Buch ___ Frau ist neu.", "options": ["der", "die", "dem"], "answer": 0, "explain": "属格，阴性 die → der。" }
+    ]
+  },
+  {
+    "id": "b1-ndeklination",
+    "level": "B1",
+    "title": "n-变格名词（n-Deklination）",
+    "kind": "detail",
+    "explanation": "<p>少数<b>阳性名词</b>除主格外，所有格（宾格/与格/属格）词尾都加 <b>-n/-en</b>，故称「弱变化名词」。</p><p>常见词：der Student、der Junge、der Herr、der Mensch、der Kollege、der Kunde、der Name、der Nachbar、der Tourist、der Polizist。</p><table><tr><th>格</th><th>der Student</th></tr><tr><td>主格</td><td>der Student</td></tr><tr><td>宾格</td><td>den Student<b>en</b></td></tr><tr><td>与格</td><td>dem Student<b>en</b></td></tr><tr><td>属格</td><td>des Student<b>en</b></td></tr></table><p>der Name 特殊：主格 der Name，其他 Name<b>n</b>s。</p>",
+    "examples": [
+      { "de": "Ich sehe den Studenten.", "zh": "我看见那个大学生。（宾格 +en）" },
+      { "de": "Ich helfe dem Kollegen.", "zh": "我帮助那个同事。（与格 +en）" },
+      { "de": "Das ist der Kunde.", "zh": "这是那位顾客。（主格不变）" },
+      { "de": "Ich kenne den Namen nicht.", "zh": "我不知道这个名字。（Name→Namen）" }
+    ],
+    "quiz": [
+      { "q": "Ich sehe ___ Studenten.", "options": ["der", "den", "dem"], "answer": 1, "explain": "n-变格名词宾格 = den + -en。" },
+      { "q": "Ich helfe ___ Kollegen.", "options": ["der", "den", "dem"], "answer": 2, "explain": "与格 = dem + -en。" },
+      { "q": "der Name 的宾格是？", "options": ["der Name", "den Namen", "den Name"], "answer": 1, "explain": "Name 宾格加 -n：den Namen。" }
+    ]
+  },
+  {
+    "id": "b1-adjdecl",
+    "level": "B1",
+    "title": "形容词词尾变化（Adjektivdeklination）",
+    "kind": "detail",
+    "explanation": "<p>形容词作定语时词尾随<b>性、数、格</b>及<b>冠词类型</b>变化，分三类：</p><p><b>1. 弱变化</b>（定冠词 der/die/das 后）：词尾简单——主格单数 -e，宾格阳 -en 其余 -e，与格全 -en。</p><p><b>2. 强变化</b>（无冠词）：形容词自身带出性数格（模仿 der 词尾）。</p><p><b>3. 混合变化</b>（ein/kein/物主代词后）：主格带出性（-er/-e/-es），其余多 -en。</p><p>例：der alte Mann（弱）、ein alter Mann（混合）、frisches Brot（强）。</p>",
+    "examples": [
+      { "de": "der alte Mann / das alte Haus", "zh": "那个老男人 / 那栋老房子（弱变化）" },
+      { "de": "ein alter Mann / ein altes Haus", "zh": "一个老男人 / 一栋老房子（混合变化）" },
+      { "de": "frisches Brot", "zh": "新鲜面包（强变化，无冠词）" },
+      { "de": "mit frischer Milch", "zh": "用新鲜牛奶（mit + 与格，强变化）" }
+    ],
+    "quiz": [
+      { "q": "ein ___ Buch", "options": ["altes", "altem", "alter"], "answer": 0, "explain": "中性、ein 后混合变化主格 = altes。" },
+      { "q": "der ___ Mann", "options": ["alte", "alter", "altes"], "answer": 0, "explain": "定冠词后弱变化，阳性主格 = alte。" },
+      { "q": "mit ___ Milch", "options": ["frische", "frischer", "frischem"], "answer": 1, "explain": "mit + 与格，阴性无冠词强变化与格 = frischer。" }
+    ]
+  },
+  {
+    "id": "b1-pronouns",
+    "level": "B1",
+    "title": "代词（Pronomen）",
+    "kind": "detail",
+    "explanation": "<p><b>人称代词</b>：ich/mich/mir、du/dich/dir、er/ihn/ihm、sie/sie/ihr、es/es/ihm、wir/uns/uns、ihr/euch/euch、sie/sie/ihnen。</p><p><b>物主代词</b>：mein/dein/sein/ihr/unser/euer/ihr，随名词性数格变化。</p><p><b>指示代词</b>：dieser/diese/dieses（这个）、jener（那个）、der/die/das（那个）。</p><p><b>关系代词</b>：der/die/das 引导关系从句，性数随先行词、格随从句功能（详见「关系从句」专题）。</p>",
+    "examples": [
+      { "de": "Ich sehe ihn jeden Tag.", "zh": "我每天看见他。（宾格 ihn）" },
+      { "de": "Ich gebe ihm das Buch.", "zh": "我把书给他。（与格 ihm）" },
+      { "de": "Das ist mein Haus.", "zh": "这是我的房子。（物主代词）" },
+      { "de": "Dieses Auto ist neu.", "zh": "这辆汽车是新的。（指示代词）" }
+    ],
+    "quiz": [
+      { "q": "Ich sehe ___ (er) jeden Tag.", "options": ["ihn", "ihm", "er"], "answer": 0, "explain": "sehen 带宾格，er 的宾格 = ihn。" },
+      { "q": "Das ist ___ (ich) Buch.", "options": ["meine", "mein", "meinen"], "answer": 1, "explain": "中性主格物主代词 = mein。" },
+      { "q": "Ich helfe ___ (sie 单数).", "options": ["sie", "ihr", "ihn"], "answer": 1, "explain": "helfen 带与格，sie(她) 的与格 = ihr。" }
+    ]
+  },
+  {
+    "id": "b1-indefinit",
+    "level": "B1",
+    "title": "不定代词（Indefinitpronomen）",
+    "kind": "detail",
+    "explanation": "<p><b>man</b>（人们，泛指）：只作主语，动词用第三人称单数。<i>Man spricht hier Deutsch.</i> 这里人们说德语。</p><p><b>jemand / niemand</b>（某人/没人）：<i>Niemand weiß das.</i> 没人知道。</p><p><b>etwas / nichts</b>（某事/没有东西，不变格）：<i>Ich habe nichts gesagt.</i> 我什么都没说。</p><p><b>jeder/jede/jedes</b>（每个）：<i>Jeder hat seine Meinung.</i> 每人都有自己的看法。</p><p><b>alle / einige / viele / wenige</b>（全部/一些/许多/少数，接复数）。</p><p><b>irgend-</b> 复合：irgendwer（某人）、irgendwo（某地）、irgendwann（某时）。</p>",
+    "examples": [
+      { "de": "Man spricht hier Deutsch.", "zh": "这里人们说德语。" },
+      { "de": "Ich habe nichts gesagt.", "zh": "我什么都没说。" },
+      { "de": "Jeder hat seine eigene Meinung.", "zh": "每个人都有自己的看法。" },
+      { "de": "Er wohnt irgendwo in Berlin.", "zh": "他住在柏林的某个地方。" }
+    ],
+    "quiz": [
+      { "q": "___ spricht hier Deutsch.（人们）", "options": ["Man", "Jeder", "Niemand"], "answer": 0, "explain": "泛指「人们」用 man。" },
+      { "q": "Ich habe ___ gesagt.", "options": ["etwas", "nichts", "niemand"], "answer": 1, "explain": "「什么都没说」= nichts gesagt。" },
+      { "q": "___ hat seine eigene Meinung.", "options": ["Alle", "Jeder", "Man"], "answer": 1, "explain": "「每个人」= jeder（单数）。" }
+    ]
+  },
+  {
+    "id": "b1-prepositions",
+    "level": "B1",
+    "title": "介词与「动词+介词」搭配",
+    "kind": "detail",
+    "explanation": "<p><b>时间介词</b>：um（整点）、am（某天/周末）、im（月/季/年）、in（将来时间段）、seit（从…以来，接现在时）、vor/nach（在…之前/之后）。</p><p><b>两用介词</b>：in/an/auf/über/unter/vor/hinter/neben/zwischen——Wo? 用与格，Wohin? 用宾格。</p><p><b>动词+介词固定搭配</b>（整组记）：sich freuen <b>auf</b>（期待未来）/ <b>über</b>（为已发生高兴）；warten <b>auf</b>；denken <b>an</b>；sich interessieren <b>für</b>；sich kümmern <b>um</b>；abhängen <b>von</b>；sprechen <b>über</b>；träumen <b>von</b>。</p><p>对人提问用介词 + wen/wem；对事用 wo(r)+介词（worauf、wofür）。</p>",
+    "examples": [
+      { "de": "Ich freue mich auf den Urlaub.", "zh": "我期待假期（未来的）。" },
+      { "de": "Ich freue mich über das Geschenk.", "zh": "我为这份礼物高兴（已收到的）。" },
+      { "de": "Ich warte auf den Bus.", "zh": "我在等公交车。" },
+      { "de": "Der Erfolg hängt von guter Vorbereitung ab.", "zh": "成功取决于充分的准备。" }
+    ],
+    "quiz": [
+      { "q": "Ich freue mich ___ den Urlaub.", "options": ["auf", "über", "für"], "answer": 0, "explain": "期待未来的事用 sich freuen auf + Akk。" },
+      { "q": "Ich warte ___ den Bus.", "options": ["für", "auf", "an"], "answer": 1, "explain": "等待 = warten auf + Akk。" },
+      { "q": "Er interessiert sich ___ Musik.", "options": ["an", "über", "für"], "answer": 2, "explain": "对…感兴趣 = sich interessieren für + Akk。" }
+    ]
+  },
+  {
+    "id": "b1-adjpraep",
+    "level": "B1",
+    "title": "形容词+介词（Adjektive mit Präpositionen）",
+    "kind": "detail",
+    "explanation": "<p>某些形容词有固定介词搭配，与动词搭配一样需整组记：</p><ul><li>stolz <b>auf</b> + Akk（为…自豪）</li><li>zufrieden <b>mit</b> + Dat（对…满意）</li><li>interessiert <b>an</b> + Dat（对…感兴趣）</li><li>abhängig <b>von</b> + Dat（依赖于）</li><li>verantwortlich <b>für</b> + Akk（对…负责）</li><li>froh/glücklich <b>über</b> + Akk（为…高兴）</li><li>böse/wütend <b>auf</b> + Akk（对…生气）</li></ul>",
+    "examples": [
+      { "de": "Ich bin stolz auf dich.", "zh": "我为你自豪。" },
+      { "de": "Er ist zufrieden mit seiner Arbeit.", "zh": "他对自己的工作满意。" },
+      { "de": "Sie ist interessiert an Kunst.", "zh": "她对艺术感兴趣。" },
+      { "de": "Wir sind abhängig vom Wetter.", "zh": "我们依赖天气。" }
+    ],
+    "quiz": [
+      { "q": "Ich bin stolz ___ dich.", "options": ["auf", "mit", "von"], "answer": 0, "explain": "为…自豪 = stolz auf + Akk。" },
+      { "q": "Er ist zufrieden ___ seiner Arbeit.", "options": ["auf", "mit", "für"], "answer": 1, "explain": "对…满意 = zufrieden mit + Dat。" },
+      { "q": "Sie ist interessiert ___ Kunst.", "options": ["für", "an", "über"], "answer": 1, "explain": "对…感兴趣 = interessiert an + Dat。" }
+    ]
+  },
+  {
+    "id": "b1-clauses",
+    "level": "B1",
+    "title": "连词与从句（Nebensätze）",
+    "kind": "detail",
+    "explanation": "<p><b>从句语序</b>：谓语放从句<b>末位</b>。从句在前，主句动词提前到第一位。</p><p><b>从属连词</b>（动词末位）：dass（宾语）、ob（是否）、weil/da（原因）、wenn（条件/每当）、als（过去一次性「当」）、obwohl（尽管）、damit（为了）、bevor/nachdem（先后）。</p><p><b>并列连词</b>（不改语序）：und、aber、oder、denn、sondern。</p><p>区分 <b>weil</b>（从句，动词末位）与 <b>denn</b>（并列，动词第二位）：<i>Ich bleibe, weil ich müde bin.</i> = <i>Ich bleibe, denn ich bin müde.</i></p>",
+    "examples": [
+      { "de": "Ich weiß, dass du heute kommst.", "zh": "我知道你今天来。（dass 从句动词末位）" },
+      { "de": "Wenn es regnet, bleibe ich zu Hause.", "zh": "下雨时我待在家。（从句在前，主句动词提前）" },
+      { "de": "Obwohl er müde ist, arbeitet er weiter.", "zh": "尽管他很累，他仍继续工作。（obwohl）" },
+      { "de": "Ich lerne Deutsch, damit ich in Deutschland arbeiten kann.", "zh": "我学德语，为了能在德国工作。（damit）" }
+    ],
+    "quiz": [
+      { "q": "Ich weiß, ___ du kommst.", "options": ["dass", "weil", "denn"], "answer": 0, "explain": "宾语从句用 dass。" },
+      { "q": "Ich bleibe zu Hause, ___ es regnet.", "options": ["denn", "weil", "aber"], "answer": 1, "explain": "原因从句用 weil（动词末位）。denn 是并列连词语序不同。" },
+      { "q": "___ es regnet, bleibe ich zu Hause.", "options": ["Wenn", "Dass", "Ob"], "answer": 0, "explain": "条件/时间从句用 wenn（每当）。" }
+    ]
+  },
+  {
+    "id": "b1-temporalsatz",
+    "level": "B1",
+    "title": "时间从句（Temporalsätze）",
+    "kind": "detail",
+    "explanation": "<p>时间从句说明动作发生的时间关系，动词末位：</p><ul><li><b>wenn</b>（每当，重复/将来）/ <b>als</b>（过去一次性「当…时」）</li><li><b>nachdem</b>（在…之后，强调先后，常用过去完成时）</li><li><b>bevor / ehe</b>（在…之前）</li><li><b>während</b>（在…期间，同时进行）</li><li><b>solange</b>（只要…一直）</li><li><b>sobald</b>（一…就）</li><li><b>seitdem / seit</b>（自从…以来）</li><li><b>bis</b>（直到…）</li></ul><p>注意：als 只用于过去一次性事件，其余重复/现在/将来用 wenn。</p>",
+    "examples": [
+      { "de": "Als ich ein Kind war, wohnte ich in Berlin.", "zh": "我小时候住在柏林。（过去一次性 als）" },
+      { "de": "Nachdem ich gegessen hatte, ging ich schlafen.", "zh": "我吃完饭就去睡了。（nachdem）" },
+      { "de": "Während ich koche, höre ich Musik.", "zh": "我做饭时听音乐。（während 同时）" },
+      { "de": "Bevor ich schlafe, lese ich ein Buch.", "zh": "睡觉前我读书。（bevor）" }
+    ],
+    "quiz": [
+      { "q": "___ ich ein Kind war, wohnte ich in Berlin.（过去一次性）", "options": ["Wenn", "Als", "Während"], "answer": 1, "explain": "过去一次性用 als。" },
+      { "q": "___ ich gegessen hatte, ging ich schlafen.", "options": ["Nachdem", "Bevor", "Bis"], "answer": 0, "explain": "「在…之后」= nachdem。" },
+      { "q": "___ ich koche, höre ich Musik.（同时）", "options": ["Während", "Sobald", "Seitdem"], "answer": 0, "explain": "同时进行用 während。" }
+    ]
+  },
+  {
+    "id": "b1-konnektoren",
+    "level": "B1",
+    "title": "双部连接词（Zweiteilige Konnektoren）",
+    "kind": "detail",
+    "explanation": "<p>成对出现的连接词，连接两个成分：</p><ul><li><b>sowohl … als auch</b>（既…又…）：<i>Er spricht sowohl Deutsch als auch Englisch.</i></li><li><b>entweder … oder</b>（要么…要么…）：<i>Entweder du kommst, oder du bleibst.</i></li><li><b>weder … noch</b>（既不…也不…，本身表否定，不再加 nicht）：<i>Ich mag weder Tee noch Kaffee.</i></li><li><b>nicht nur … sondern auch</b>（不仅…而且…）</li><li><b>je … desto/umso</b>（越…越…）：<i>Je mehr ich lerne, desto besser verstehe ich.</i></li></ul><p>注意 weder…noch 已含否定，不能再用 nicht/kein。</p>",
+    "examples": [
+      { "de": "Er spricht sowohl Deutsch als auch Englisch.", "zh": "他既说德语也说英语。" },
+      { "de": "Ich mag weder Tee noch Kaffee.", "zh": "我既不喜欢茶也不喜欢咖啡。" },
+      { "de": "Je mehr ich lerne, desto besser verstehe ich.", "zh": "我学得越多，就理解得越好。" },
+      { "de": "Entweder wir gehen ins Kino, oder wir bleiben zu Hause.", "zh": "我们要么去电影院，要么待在家。" }
+    ],
+    "quiz": [
+      { "q": "Er spricht ___ Deutsch ___ Englisch.（既…又）", "options": ["sowohl…als auch", "weder…noch", "entweder…oder"], "answer": 0, "explain": "「既…又」= sowohl…als auch。" },
+      { "q": "Ich mag ___ Tee ___ Kaffee.（既不…也不）", "options": ["sowohl…als auch", "weder…noch", "nicht nur…sondern auch"], "answer": 1, "explain": "「既不…也不」= weder…noch（本身否定）。" },
+      { "q": "___ mehr ich lerne, ___ besser verstehe ich.", "options": ["Je…desto", "Weder…noch", "Sowohl…als auch"], "answer": 0, "explain": "「越…越」= je…desto/umso。" }
+    ]
+  },
+  {
+    "id": "b1-konjunktionaladverb",
+    "level": "B1",
+    "title": "连接副词（Konjunktionaladverbien）",
+    "kind": "detail",
+    "explanation": "<p>连接副词连接两个<b>主句</b>，与连词不同——它占句中的位置，动词仍在第二位（因为它是句子成分，可放第一位或中位）。</p><ul><li><b>deshalb / darum / daher</b>（因此）</li><li><b>trotzdem</b>（尽管如此）</li><li><b>außerdem</b>（此外）</li><li><b>sonst</b>（否则）</li><li><b>dann</b>（然后）</li></ul><p>用法：<i>Ich bin müde. Trotzdem gehe ich ins Fitnessstudio.</i>（trotzdem 后动词第二位）<i>Ich bin müde, deshalb bleibe ich zu Hause.</i>（deshalb 后动词第二位）</p>",
+    "examples": [
+      { "de": "Ich bin müde. Trotzdem gehe ich noch zum Sport.", "zh": "我很累。尽管如此我还是去运动。" },
+      { "de": "Es regnet, deshalb bleibe ich zu Hause.", "zh": "下雨，因此我待在家。" },
+      { "de": "Beeil dich, sonst kommen wir zu spät.", "zh": "快点，否则我们会迟到。" },
+      { "de": "Ich lerne Deutsch. Außerdem übe ich jeden Tag.", "zh": "我学德语。此外我每天练习。" }
+    ],
+    "quiz": [
+      { "q": "Ich bin müde. ___ gehe ich trotzdem zum Sport.", "options": ["Trotzdem", "Obwohl", "Weil"], "answer": 0, "explain": "连接副词 trotzdem 后动词第二位；obwohl 是从属连词（动词末位）。" },
+      { "q": "Es regnet, ___ bleibe ich zu Hause.", "options": ["deshalb", "weil", "denn"], "answer": 0, "explain": "连接副词 deshalb（后动词第二位）。" },
+      { "q": "Beeil dich, ___ kommen wir zu spät.", "options": ["sonst", "weil", "dass"], "answer": 0, "explain": "「否则」= sonst。" }
+    ]
+  },
+  {
+    "id": "b1-passive",
+    "level": "B1",
+    "title": "被动语态（Passiv）",
+    "kind": "detail",
+    "explanation": "<p>被动强调动作本身或动作对象，施动者常省略或用 <b>von + 与格</b>（人）/<b>durch + 宾格</b>（事/物）引出。</p><p>构成 = <b>werden</b>（按人称变位）+ 过去分词。</p><p><b>现在被动</b>：Das Haus <b>wird</b> gebaut. 房子正在被建造。</p><p><b>过去被动</b>：Das Haus <b>wurde</b> gebaut. 房子（过去）被建造。</p><p><b>完成被动</b>：Das Haus <b>ist</b> gebaut <b>worden</b>. 房子已经建好了。</p><p>情态动词被动：müssen + PII + werden。<i>Das Haus muss gebaut werden.</i></p>",
+    "examples": [
+      { "de": "Das Auto wird repariert.", "zh": "汽车正在被修理。（现在被动）" },
+      { "de": "Das Buch wurde gestern geschrieben.", "zh": "这本书昨天被写完。（过去被动）" },
+      { "de": "Der Brief ist geschickt worden.", "zh": "信已经寄出去了。（完成被动）" },
+      { "de": "Das Haus muss gebaut werden.", "zh": "房子必须被建造。（情态动词被动）" }
+    ],
+    "quiz": [
+      { "q": "Das Haus ___ gebaut.（现在被动）", "options": ["wird", "ist", "hat"], "answer": 0, "explain": "现在被动 = wird + 过去分词。" },
+      { "q": "Das Haus ___ gestern gebaut.（过去被动）", "options": ["wird", "wurde", "ist"], "answer": 1, "explain": "过去被动 = wurde + 过去分词。" },
+      { "q": "Das Haus ___ gebaut worden.（完成被动）", "options": ["wird", "wurde", "ist"], "answer": 2, "explain": "完成被动 = ist + 过去分词 + worden。" }
+    ]
+  },
+  {
+    "id": "b1-konjunktiv2",
+    "level": "B1",
+    "title": "虚拟式（Konjunktiv II）",
+    "kind": "detail",
+    "explanation": "<p>Konjunktiv II 表<b>礼貌请求、愿望、假设</b>（与现实不符）。</p><p><b>现在/将来</b>：<b>würde + 原形</b>（通用）；sein/haben/情态动词有专属形式：wäre、hätte、könnte、sollte、müsste、möchte。</p><p><b>过去（Konjunktiv II der Vergangenheit）</b>：<b>hätte/wäre + Partizip II</b>，表对过去的假设/遗憾。<i>Wenn ich mehr gelernt hätte, hätte ich die Prüfung bestanden.</i> 如果我多学了，就通过考试了。</p><p>礼貌：<i>Ich hätte gern einen Kaffee.</i> 我想要杯咖啡。</p>",
+    "examples": [
+      { "de": "Ich hätte gern einen Kaffee.", "zh": "我想要一杯咖啡。（礼貌）" },
+      { "de": "Könnten Sie mir bitte helfen?", "zh": "您能帮我一下吗？（礼貌请求）" },
+      { "de": "Wenn ich Zeit hätte, würde ich reisen.", "zh": "如果我有时间，我就去旅行。（假设现在）" },
+      { "de": "Wenn ich mehr gelernt hätte, hätte ich bestanden.", "zh": "如果我多学了，就通过了。（假设过去）" }
+    ],
+    "quiz": [
+      { "q": "Ich ___ gern einen Kaffee.", "options": ["habe", "hätte", "hatte"], "answer": 1, "explain": "礼貌表达用 haben 的 KII = hätte。" },
+      { "q": "Wenn ich Zeit ___, würde ich reisen.", "options": ["habe", "hätte", "hatte"], "answer": 1, "explain": "假设（非现实）用 KII hätte。" },
+      { "q": "Wenn ich mehr gelernt ___, hätte ich bestanden.（过去）", "options": ["hätte", "habe", "hatte"], "answer": 0, "explain": "过去虚拟 = hätte + Partizip II（gelernt）。" }
+    ]
+  },
+  {
+    "id": "b1-relativsatz",
+    "level": "B1",
+    "title": "关系从句（Relativsätze）",
+    "kind": "detail",
+    "explanation": "<p>关系从句修饰名词，由<b>关系代词</b>引导，紧跟先行词；性数随先行词、格随从句功能；动词末位。</p><p><b>关系代词 der/die/das</b>：<i>Der Mann, der dort steht, ist mein Lehrer.</i> 站在那里的男人是我的老师。</p><p><b>wo / wohin / woher</b>（指地点）：<i>die Stadt, wo ich wohne</i> 我住的城市。</p><p><b>was / wer</b>（指事/泛指人）：<i>Alles, was ich weiß.</i> 我所知道的一切。</p><p><b>介词 + 关系代词</b>：<i>der Freund, auf den ich warte</i> 我在等的朋友。</p>",
+    "examples": [
+      { "de": "Der Mann, der dort steht, ist mein Lehrer.", "zh": "站在那里的男人是我的老师。" },
+      { "de": "Die Frau, die dort steht, kenne ich.", "zh": "站在那里的那个女人我认识。" },
+      { "de": "Das ist die Stadt, wo ich wohne.", "zh": "这是我住的城市。（wo）" },
+      { "de": "Das ist der Freund, auf den ich warte.", "zh": "这是我在等的朋友。（介词+关系代词）" }
+    ],
+    "quiz": [
+      { "q": "Der Mann, ___ dort steht, ist mein Lehrer.", "options": ["der", "den", "dem"], "answer": 0, "explain": "关系代词阳性主格（从句主语）= der。" },
+      { "q": "Die Frau, ___ ich sehe, ist meine Lehrerin.", "options": ["die", "den", "der"], "answer": 0, "explain": "阴性宾格关系代词 = die。" },
+      { "q": "Das ist die Stadt, ___ ich wohne.", "options": ["wo", "die", "was"], "answer": 0, "explain": "地点用 wo。" }
+    ]
+  },
+  {
+    "id": "b1-comparative",
+    "level": "B1",
+    "title": "比较级、最高级与比较句",
+    "kind": "detail",
+    "explanation": "<p><b>比较级</b>：原级 + -er（少数加变音 groß→größer）。「比…」用 <b>als</b>。</p><p><b>最高级</b>：表语/副词用 <b>am + -sten</b>；定语用 der/die/das + -ste。</p><p><b>不规则</b>：gut→besser→am besten；viel→mehr→am meisten；gern→lieber→am liebsten；hoch→höher→am höchsten；nah→näher→am nächsten。</p><p><b>同级</b>：so … wie（和…一样）、nicht so … wie（不如）。</p><p><b>双比较级</b>：je + 比较级 … desto/umso + 比较级（越…越…）。<i>Je mehr, desto besser.</i></p>",
+    "examples": [
+      { "de": "Mein Auto ist schneller als deins.", "zh": "我的车比你的快。" },
+      { "de": "Er läuft am schnellsten.", "zh": "他跑得最快。" },
+      { "de": "Sie ist so fleißig wie ihre Schwester.", "zh": "她和她姐姐一样勤奋。" },
+      { "de": "Je mehr ich übe, desto besser werde ich.", "zh": "我练得越多，就变得越好。" }
+    ],
+    "quiz": [
+      { "q": "Mein Auto ist schneller ___ deins.", "options": ["wie", "als", "dass"], "answer": 1, "explain": "比较级后用 als（比）。" },
+      { "q": "「gut」的最高级是？", "options": ["am gutesten", "am besten", "besser"], "answer": 1, "explain": "gut 不规则：gut→besser→am besten。" },
+      { "q": "___ mehr ich lerne, ___ besser verstehe ich.", "options": ["Je…desto", "Als…wie", "So…wie"], "answer": 0, "explain": "「越…越」= je…desto/umso。" }
+    ]
+  },
+  {
+    "id": "b1-infinitive",
+    "level": "B1",
+    "title": "不定式结构（Infinitiv）",
+    "kind": "detail",
+    "explanation": "<p><b>1. zu + 动词原形</b>：某些动词/形容词后接「zu 不定式」，zu 在动词前（可分动词插中间：aufzustehen）。</p><p><b>2. um … zu</b>（为了）：表目的，主语与主句一致。<i>Ich lerne, um die Prüfung zu bestehen.</i></p><p><b>3. statt … zu</b>（没有…而…）：<i>Er spielt, statt zu lernen.</i></p><p><b>4. ohne … zu</b>（没有…就…）：<i>Er ging, ohne etwas zu sagen.</i></p><p>主语不同时，用从句 <b>damit</b> 代替 um … zu。</p>",
+    "examples": [
+      { "de": "Ich versuche, mehr Deutsch zu sprechen.", "zh": "我尽量多说德语。（zu 不定式）" },
+      { "de": "Ich lerne, um die Prüfung zu bestehen.", "zh": "我学习是为了通过考试。（um … zu）" },
+      { "de": "Er ging, ohne etwas zu sagen.", "zh": "他什么都没说就走了。（ohne … zu）" },
+      { "de": "Er spielt, statt zu lernen.", "zh": "他不学习而玩。（statt … zu）" }
+    ],
+    "quiz": [
+      { "q": "Ich lerne, ___ die Prüfung zu bestehen.", "options": ["damit", "um", "ohne"], "answer": 1, "explain": "表目的、主语一致用 um … zu。" },
+      { "q": "Er ging, ___ etwas zu sagen.", "options": ["um", "statt", "ohne"], "answer": 2, "explain": "「没有…就」= ohne … zu。" },
+      { "q": "可分动词「aufstehen」的 zu 不定式是？", "options": ["zu aufstehen", "aufzustehen", "auf zu stehen"], "answer": 1, "explain": "可分动词 zu 插在词中间：aufzustehen。" }
+    ]
+  },
+  {
+    "id": "b1-partizip",
+    "level": "B1",
+    "title": "分词作形容词（Partizipien als Adjektive）",
+    "kind": "detail",
+    "explanation": "<p>过去分词（Partizip II）和现在分词（Partizip I）可作定语形容词，需加形容词词尾。</p><p><b>Partizip I（现在分词）</b>：动词原形 + d，表<b>主动、进行</b>。<i>das schlafende Kind</i> 正在睡觉的孩子。</p><p><b>Partizip II（过去分词）</b>：表<b>被动、已完成</b>。<i>das geschlossene Fenster</i> 关着的窗（被关上的）。</p><p>区分：<i>der kochende Mann</i>（正在做饭的男人，主动）vs <i>das gekochte Ei</i>（煮熟的蛋，被动）。</p>",
+    "examples": [
+      { "de": "Das schlafende Kind ist ruhig.", "zh": "正在睡觉的孩子很安静。（主动进行）" },
+      { "de": "Das geschlossene Fenster lässt keine Luft herein.", "zh": "关着的窗户不透气。（被动完成）" },
+      { "de": "Das gekochte Ei schmeckt gut.", "zh": "煮熟的鸡蛋很好吃。" },
+      { "de": "Die wartenden Leute stehen vor der Tür.", "zh": "等待的人们站在门前。（主动）" }
+    ],
+    "quiz": [
+      { "q": "das ___ Kind（正在睡觉的）", "options": ["schlafende", "geschlafene", "schlafendes"], "answer": 0, "explain": "现在分词表主动进行 = schlafen + d = schlafend，das 后弱变化 +e。" },
+      { "q": "das ___ Fenster（关着的）", "options": ["schließende", "geschlossene", "geschließene"], "answer": 1, "explain": "过去分词表被动完成 = geschlossen。" },
+      { "q": "der ___ Mann（正在做饭的）", "options": ["kochende", "gekochte", "kochendes"], "answer": 0, "explain": "主动进行用现在分词 kochend，der 后弱变化 +e。" }
+    ]
+  },
+  {
+    "id": "b1-modalaehnlich",
+    "level": "B1",
+    "title": "类情态动词（Modalverbähnliche Verben）",
+    "kind": "detail",
+    "explanation": "<p>某些动词+zu 不定式表达情态含义，类似情态动词：</p><ul><li><b>haben + zu + Infinitiv</b>（必须/不得不）：<i>Ich habe viel zu tun.</i> 我有很多事要做。</li><li><b>sein + zu + Infinitiv</b>（能够/应该被，含被动义）：<i>Das Problem ist zu lösen.</i> 这问题可以解决。</li><li><b>scheinen + zu + Infinitiv</b>（似乎）：<i>Er scheint krank zu sein.</i> 他似乎病了。</li><li><b>sich lassen + Infinitiv</b>（能被，被动义）：<i>Das lässt sich machen.</i> 这能办到。</li><li><b>brauchen + nur/zu</b>（只需）：<i>Du brauchst nicht zu kommen.</i> 你不必来。</li></ul>",
+    "examples": [
+      { "de": "Ich habe heute viel zu tun.", "zh": "我今天有很多事要做。（haben + zu）" },
+      { "de": "Das Problem ist leicht zu lösen.", "zh": "这问题容易解决。（sein + zu，被动义）" },
+      { "de": "Er scheint krank zu sein.", "zh": "他似乎病了。（scheinen + zu）" },
+      { "de": "Das lässt sich nicht ändern.", "zh": "这无法改变。（sich lassen）" }
+    ],
+    "quiz": [
+      { "q": "Ich habe viel ___ tun.", "options": ["zu", "um", "ohne"], "answer": 0, "explain": "haben + zu + Infinitiv（必须做）。" },
+      { "q": "Das Problem ist leicht ___ lösen.", "options": ["zu", "um", "ohne"], "answer": 0, "explain": "sein + zu + Infinitiv（能够被，被动义）。" },
+      { "q": "Er scheint krank ___ sein.", "options": ["zu", "um", "ohne"], "answer": 0, "explain": "scheinen + zu + Infinitiv（似乎）。" }
+    ]
+  }
+]
